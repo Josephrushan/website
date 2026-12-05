@@ -219,6 +219,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='main-css' href='wp-content/themes/phnmn/assets/css/main91d2.css?ver=1716814084' media='all' />
 <style>
 #security { display: none !important; }
+.clipped-bottom, .clipped-top, .clipped-bottom.clipped-top { clip-path: none; }
+.clipped-bottom::after, .clipped-top::before { display: none; }
 header nav > ul.educater-flat-nav { gap: 28px; }
 header nav > ul.educater-flat-nav > li { margin: 0; }
 header nav > ul.educater-flat-nav > li > a { white-space: nowrap; }
