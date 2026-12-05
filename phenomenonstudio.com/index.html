@@ -239,6 +239,17 @@ header:has(.gam.active) a.logo .header-logo-light { display: block; }
 .educater-mobile-nav a { display: flex; min-height: 68px; align-items: center; border-bottom: 1px solid rgba(0,23,37,.12); color: #001725; text-decoration: none; }
 .educater-mobile-nav a span { font-size: 22px; }
 .educater-mobile-nav .educater-mobile-download { margin: 24px 0; min-height: 60px; justify-content: center; border: 0; border-radius: 999px; background: #001725; color: #fff; }
+@media (max-width: 600px) {
+    .services_section .scroll_slider .left ul {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0;
+        width: max-content;
+        min-width: 100%;
+    }
+    .services_section .scroll_slider .left ul li { flex: 0 0 auto; white-space: nowrap; }
+    .services_section .scroll_slider .left ul li a { padding: 8px 5px; font-size: 13px; }
+}
 </style>
 <script id="main-fine-script-js" src="wp-content/themes/phnmn/assets/js/fine-min91d2.js?ver=1716814084"></script>
 <script id="main-min-scripts-js-before">
@@ -715,11 +726,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="next_block_sticky">
     <section class="hero bg--dark clipped-bottom next_block_sticky checker-header">
     <div class="container color--white">
-                    <div class="flex v--center gap-12 fd--column-mob v--start-mob mb-24 mb-16-mob">
-                <div class="txt txt--caption-m color--white-secondary uppercase fw-600 isview slidetop scramble section-alt"><h1>The Digital Campus Ecosystem</h1></div>                <a href="#security" class="badge isview slidetop flex v--center gap-8 p-12 radius-4 bg--white-low-contrast">
-                    <img src="../assets/educater-appicon.png" alt="educater. PWA" style="width:20px;height:20px;border-radius:50%">
-                    <span class="txt txt--caption-m color--white uppercase fw-600">50 Rand / Month · Per Child</span>
-                </a>
+                    <div class="mb-24 mb-16-mob">
+                <div class="txt txt--caption-m color--white-secondary uppercase fw-600 isview slidetop scramble section-alt"><h1>The Digital Campus Ecosystem</h1></div>
             </div>
                 <div class="nobr-mob title title--xl mw1040 isview slidetop trd02 new-animate"><h2><span class="a-word"><span style="transition-delay:0s">The</span></span> <span class="a-word"><span style="transition-delay:0.08s">digital</span></span> <span class="a-word"><span style="transition-delay:0.16s">school</span></span> <span class="a-word"><span style="transition-delay:0.24s">experience</span></span> <span class="a-word"><span style="transition-delay:0.32s">for</span></span> <span class="a-word"><span style="transition-delay:0.4s">modern</span></span> <span class="a-word"><span style="transition-delay:0.48s">campuses</span></span></h2></div>                <div class="mt-24 flex v--centerh--start gap-8 fd--column-mob isview slidetop trd04">
             <a class="btn btn--orange hover--white btn--lg-desk arr arr-right" href="https://app.educater.co.za" target="_blank"><span><b>Get Started</b></span></a>            <a class="btn btn--white-light arr arr-right hover--white btn--lg-desk" href="#security" target="_self"><span><b>View Pricing</b></span></a>        </div>
@@ -1785,7 +1793,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="title title--xl mt-24 mt-16-mob color--dark mw1040 isview slidetop new-animate trd02"><span class="a-word"><span style="transition-delay:0s">Install</span></span> <span class="a-word"><span style="transition-delay:0.08s">Educater</span></span> <span class="a-word"><span style="transition-delay:0.16s">on</span></span> <span class="a-word"><span style="transition-delay:0.24s">any</span></span> <span class="a-word"><span style="transition-delay:0.32s">device</span></span> <span class="a-word"><span style="transition-delay:0.4s">in</span></span> <span class="a-word"><span style="transition-delay:0.48s">seconds</span></span></div>
     </div>
     <div class="mt-40 mt-32-mob awards_container ov-hidden">
-        <div class="grid awards_wrap col-3 col-2-tablet isview slidetop">
+        <div class="grid awards_wrap col-3 col-2-tablet col-1-mob isview slidetop">
                         <div class="col flex fd--column v--start col-1">
                 <div class="img-wrap">
                     <img class="" src="../assets/ui/inst-ios.svg" alt="iOS Safari Install" loading="lazy" decoding="async" style="">                </div>
