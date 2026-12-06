@@ -1,0 +1,1 @@
+var e=()=>window.__syReveal??Promise.resolve();export{e as t};

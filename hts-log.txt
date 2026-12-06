@@ -1,21 +1,214 @@
-HTTrack3.52-0 launched on Fri, 04 Dec 2026 22:52:37 at https://phenomenonstudio.com/?utm_source=designrush&utm_medium=referral&utm_campaign=page +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
-(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://phenomenonstudio.com/?utm_source=designrush&utm_medium=referral&utm_campaign=page -O1 "C:\My Web Sites\my site" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+HTTrack3.52-0 launched on Sun, 06 Dec 2026 20:49:34 at https://www.studioyellow.xyz/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Pxs2u1%s%uN0%I0p3DaK0H0%kf2o0%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://www.studioyellow.xyz/ -O1 "C:\My Web Sites\https___www.studioyellow.xyz_" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
 
 Information, Warnings and Errors reported for this mirror:
 note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
 	such as username/password authentication for websites mirrored in this project
 	do not share these files/folders if you want these information to remain private
 
-22:54:24	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://phenomenonstudio.com/?utm_source=designrush&utm_medium=referral&utm_campaign=page)
-22:54:24	Error: 	"Bad Request" (400) at link https://phenomenonstudio.com/cdn-cgi/zaraz/s.js?z= (from https://phenomenonstudio.com/?utm_source=designrush&utm_medium=referral&utm_campaign=page)
-22:54:24	Error: 	"Not Found" (404) at link https://phenomenonstudio.com/Compressing creativity into .svg (from https://phenomenonstudio.com/?utm_source=designrush&utm_medium=referral&utm_campaign=page)
-22:59:56	Error: 	Exit requested by shell or user
-22:59:56	Warning: 	Mirror stopped by user, 1 transfer(s) aborted
-22:59:57	Error: 	Exit requested by shell or user
-22:59:57	Warning: 	Mirror aborted: keeping all previously mirrored files
+20:50:56	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br: Permission denied
+20:51:16	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es: Permission denied
+20:52:14	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work: Permission denied
+20:52:22	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/framework: Permission denied
+20:52:27	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/about-us: Permission denied
+20:57:31	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/articles: Permission denied
+20:57:34	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/contact: Permission denied
+20:57:41	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/branding: Permission denied
+20:57:47	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/branding/brand-strategy: Permission denied
+20:57:55	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/branding/visual-identity: Permission denied
+20:57:58	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/branding/messaging: Permission denied
+20:58:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/web: Permission denied
+20:58:10	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/web/webflow-development: Permission denied
+20:58:17	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/web/custom-web-development: Permission denied
+20:58:20	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/web/seo-aeo: Permission denied
+20:58:26	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/marketing: Permission denied
+20:58:29	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/marketing/paid-media: Permission denied
+20:58:37	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/marketing/content-social: Permission denied
+20:58:38	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/marketing/sales-strategy: Permission denied
+20:58:44	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services/experiences: Permission denied
+20:58:48	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/sy-tech: Permission denied
+20:58:53	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/sy-tech/saas-development: Permission denied
+20:59:01	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/services: Permission denied
+20:59:21	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/alma: Permission denied
+21:00:13	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/hybank: Permission denied
+21:00:15	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/solutions/architects-developers-and-interior-designers: Permission denied
+21:00:18	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/solutions/funded-startups-and-saas: Permission denied
+21:00:22	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/solutions/premium-services: Permission denied
+21:00:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/legal: Permission denied
+21:00:36	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/work: Permission denied
+21:00:36	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/framework: Permission denied
+21:00:36	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/about-us: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/articles: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/contact: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/branding: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/branding/brand-strategy: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/branding/visual-identity: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/branding/messaging: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/web: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/web/webflow-development: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/web/custom-web-development: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/web/seo-aeo: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/marketing: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/marketing/paid-media: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/marketing/content-social: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/marketing/sales-strategy: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services/experiences: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/sy-tech: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/sy-tech/saas-development: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/sy-tech/ai-agents-chatbots: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/sy-tech/ai-automation: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/sy-tech/custom-systems-integrations: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/sy-tech/data-tracking-attribution: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/products: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/services: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/work/alma: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/work/hybank: Permission denied
+21:01:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/solutions/architects-developers-and-interior-designers: Permission denied
+21:01:55	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/solutions/funded-startups-and-saas: Permission denied
+21:01:55	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/solutions/premium-services: Permission denied
+21:01:55	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/pt-br/legal: Permission denied
+21:02:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/work: Permission denied
+21:02:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/framework: Permission denied
+21:02:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/about-us: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/articles: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/contact: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/branding: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/branding/brand-strategy: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/branding/visual-identity: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/branding/messaging: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/web: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/web/webflow-development: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/web/custom-web-development: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/web/seo-aeo: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/marketing: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/marketing/paid-media: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/marketing/content-social: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/marketing/sales-strategy: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services/experiences: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/sy-tech: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/sy-tech/saas-development: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/sy-tech/ai-agents-chatbots: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/sy-tech/ai-automation: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/sy-tech/custom-systems-integrations: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/sy-tech/data-tracking-attribution: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/products: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/services: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/work/alma: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/work/hybank: Permission denied
+21:03:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/solutions/architects-developers-and-interior-designers: Permission denied
+21:03:24	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/solutions/funded-startups-and-saas: Permission denied
+21:03:24	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/solutions/premium-services: Permission denied
+21:03:24	Error: 	"Not Found" (404) at link https://www.studioyellow.xyz/es/privacy (from https://www.studioyellow.xyz/es)
+21:03:24	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/es/legal: Permission denied
+21:03:56	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/chatsy: Permission denied
+21:04:18	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/mrhub: Permission denied
+21:04:58	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/victory-springs: Permission denied
+21:05:47	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/labate: Permission denied
+21:06:17	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/muvy-pdv: Permission denied
+21:07:03	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/rebecca-zung: Permission denied
+21:07:44	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/kickracism: Permission denied
+21:08:14	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/2future: Permission denied
+21:08:47	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/alpha: Permission denied
+21:09:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/brandstation: Permission denied
+21:09:37	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/clicksign: Permission denied
+21:10:10	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/luxecar: Permission denied
+21:10:43	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/smashing-numbers: Permission denied
+21:11:45	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/corvanta: Permission denied
+21:12:12	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/climber: Permission denied
+21:12:38	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/derma-cuore: Permission denied
+21:13:02	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/kayvon-kay: Permission denied
+21:13:26	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/shephard: Permission denied
+21:13:57	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/work/tribo: Permission denied
+21:14:10	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-every-brand-needs-a-clear-value-proposition: Permission denied
+21:14:14	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-turn-a-brand-refresh-into-a-growth-strategy: Permission denied
+21:14:22	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/what-makes-a-website-feel-professional: Permission denied
+21:14:25	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-build-a-brand-that-stands-out-in-a-crowded-market: Permission denied
+21:14:33	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-your-website-traffic-is-not-converting-into-leads: Permission denied
+21:14:38	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-improve-website-conversions-without-redesigning-everything: Permission denied
+21:14:41	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-role-of-brand-voice-in-building-customer-trust: Permission denied
+21:14:44	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-create-a-premium-customer-journey-online: Permission denied
+21:14:49	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-build-a-digital-presence-that-matches-your-business-goals: Permission denied
+21:14:52	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-difference-between-a-nice-website-and-a-strategic-website: Permission denied
+21:14:55	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-premium-brands-need-more-than-a-logo: Permission denied
+21:14:58	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-create-a-brand-system-that-scales-with-your-business: Permission denied
+21:15:01	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-role-of-storytelling-in-branding-and-web-design: Permission denied
+21:15:04	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-make-your-website-feel-more-human: Permission denied
+21:15:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-design-a-website-for-high-ticket-clients: Permission denied
+21:15:10	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-best-website-sections-every-service-business-needs: Permission denied
+21:15:13	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-build-a-brand-that-customers-remember: Permission denied
+21:15:17	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-consistency-is-the-secret-to-strong-branding: Permission denied
+21:15:20	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-use-design-to-communicate-authority: Permission denied
+21:15:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/what-makes-a-brand-feel-modern: Permission denied
+21:15:26	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-align-your-website-with-your-sales-process: Permission denied
+21:15:29	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-your-about-page-is-more-important-than-you-think: Permission denied
+21:15:32	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-write-website-copy-that-supports-your-brand-strategy: Permission denied
+21:15:35	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-use-case-studies-to-build-trust-and-win-better-clients: Permission denied
+21:15:39	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-role-of-photography-and-art-direction-in-premium-branding: Permission denied
+21:15:42	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-create-a-website-that-feels-simple-clear-and-sophisticated: Permission denied
+21:15:45	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-business-owners-should-invest-in-strategy-before-marketing: Permission denied
+21:15:51	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-hidden-cost-of-an-outdated-website: Permission denied
+21:15:54	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-strategic-design-helps-businesses-charge-premium-prices: Permission denied
+21:15:57	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-make-your-business-look-more-trustworthy-online: Permission denied
+21:16:01	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-psychology-of-color-in-branding-and-website-design: Permission denied
+21:16:04	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-typography-shapes-the-way-customers-perceive-your-brand: Permission denied
+21:16:07	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/what-your-website-says-about-your-business-before-you-say-a-word: Permission denied
+21:16:10	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-create-a-brand-experience-that-feels-consistent-everywhere: Permission denied
+21:16:13	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-your-website-should-be-your-best-salesperson: Permission denied
+21:16:16	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-know-when-your-visual-identity-is-holding-your-business-back: Permission denied
+21:16:20	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-build-a-premium-brand-that-customers-trust: Permission denied
+21:16:22	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/customer-personas-for-branding-how-to-design-for-the-people-who-actually-buy: Permission denied
+21:16:25	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/branding-for-consultants-coaches-and-experts-how-to-build-authority-online: Permission denied
+21:16:29	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-market-research-helps-brands-find-their-best-positioning-opportunity: Permission denied
+21:16:32	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/branding-for-luxury-and-premium-service-businesses-how-to-increase-perceived-value: Permission denied
+21:16:35	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/healthcare-and-wellness-branding-how-clinics-can-build-trust-online: Permission denied
+21:16:38	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/real-estate-branding-and-website-design-how-to-sell-trust-lifestyle-and-value: Permission denied
+21:16:41	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/financial-services-website-design-how-to-communicate-trust-and-innovation: Permission denied
+21:16:44	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/ecommerce-website-design-how-branding-ux-and-conversion-work-together: Permission denied
+21:16:47	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/shopify-vs-webflow-for-ecommerce-which-platform-fits-your-brand: Permission denied
+21:16:50	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/seo-and-web-design-how-to-build-a-website-that-ranks-and-converts: Permission denied
+21:16:53	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/technical-seo-for-website-redesigns-what-business-owners-need-to-know: Permission denied
+21:16:56	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/on-page-seo-for-service-businesses-how-to-structure-pages-that-rank: Permission denied
+21:16:59	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/content-marketing-for-premium-brands-how-to-build-authority-through-seo: Permission denied
+21:17:02	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-create-a-blog-strategy-that-attracts-better-clients: Permission denied
+21:17:06	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/conversion-rate-optimization-how-to-turn-more-website-traffic-into-revenue: Permission denied
+21:17:08	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-your-brand-messaging-matters-as-much-as-your-visual-identity: Permission denied
+21:17:11	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/marketing-automation-for-service-businesses-a-practical-growth-guide: Permission denied
+21:17:15	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/crm-integration-and-brand-experience-why-customer-data-shapes-better-marketing: Permission denied
+21:17:18	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/demand-generation-vs-lead-generation-which-strategy-does-your-brand-need: Permission denied
+21:17:22	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/performance-marketing-meets-brand-strategy-how-to-grow-without-diluting-your-brand: Permission denied
+21:17:25	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/website-design-vs-website-development-what-business-owners-need-to-know: Permission denied
+21:17:28	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-complete-guide-to-web-design-services-for-growing-brands: Permission denied
+21:17:31	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-build-a-website-that-turns-visitors-into-qualified-leads: Permission denied
+21:17:34	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/responsive-web-design-why-mobile-experience-defines-brand-trust: Permission denied
+21:17:37	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/homepage-design-best-practices-for-premium-brands: Permission denied
+21:17:40	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/landing-page-design-how-to-create-pages-that-convert: Permission denied
+21:17:43	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/ui-ux-design-for-business-websites-how-better-experience-drives-growth: Permission denied
+21:17:46	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/website-navigation-best-practices-that-improve-trust-and-conversions: Permission denied
+21:17:50	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/webflow-website-design-when-it-is-the-right-choice-for-a-premium-brand: Permission denied
+21:17:53	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/website-templates-vs-custom-web-design-what-is-best-for-your-business: Permission denied
+21:17:56	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/the-complete-guide-to-brand-identity-design-for-growing-companies: Permission denied
+21:17:59	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/what-is-brand-positioning-strategy-and-why-does-it-matter: Permission denied
+21:18:02	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/website-redesign-checklist-how-to-modernize-your-site-without-losing-seo: Permission denied
+21:18:05	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/web-design-and-branding-why-your-website-should-be-built-around-strategy: Permission denied
+21:18:08	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/what-makes-a-website-look-premium-and-convert-better: Permission denied
+21:18:11	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/small-business-website-design-what-founders-should-know-before-hiring-an-agency: Permission denied
+21:18:15	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/web-design-for-startups-how-to-build-trust-clarity-and-momentum-online: Permission denied
+21:18:18	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-beautiful-websites-fail-when-they-ignore-strategy-and-conversion: Permission denied
+21:18:23	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/digital-marketing-everything-you-need-to-know: Permission denied
+21:18:27	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/studio-yellow-elevating-branding-excellence-in-vancouver-bc: Permission denied
+21:18:35	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-ai-is-transforming-ux-design: Permission denied
+21:18:38	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/15-signs-your-brand-needs-a-website-redesign-now: Permission denied
+21:18:42	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/how-to-choose-the-right-web-design-agency-for-your-brand: Permission denied
+21:18:45	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/why-use-webflow: Permission denied
+21:18:47	Error: 	Exit requested by shell or user
+21:18:47	Warning: 	Mirror stopped by user, 1 transfer(s) aborted
+21:18:47	Error: 	Unable to save file C:/My Web Sites/https___www.studioyellow.xyz_/www.studioyellow.xyz/article/human-creativity-as-the-new-luxury-the-human-fingerprint-in-modern-branding: Permission denied
+21:18:47	Error: 	Exit requested by shell or user
+21:18:47	Warning: 	Mirror aborted: keeping all previously mirrored files
 
-HTTrack Website Copier/3.52-0 mirror aborted after 7 minutes 20 seconds : 1089 links scanned, 1049 files written (370800093 bytes overall) [323865107 bytes received at 736057 bytes/sec], 62174346 bytes transferred using HTTP compression in 623 files, ratio 18%, 43.6 requests per connection
-(5 errors, 2 warnings, 0 messages)
+HTTrack Website Copier/3.52-0 mirror aborted after 29 minutes 13 seconds : 3431 links scanned, 3415 files written (450691933 bytes overall) [371315467 bytes received at 211817 bytes/sec], 104000753 bytes transferred using HTTP compression in 1039 files, ratio 19%
+(197 errors, 2 warnings, 0 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
 * * MIRROR ABORTED! * *
 The mirror stopped before the end. Start it again with --continue to resume it.
 The cache is kept: nothing has to be restored or deleted by hand.
