@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" role="img" aria-labelledby="title">
+  <title id="title">Educater grade chats</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001827"/>
+      <stop offset="1" stop-color="#0b3944"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="576" fill="url(#background)"/>
+  <circle cx="870" cy="110" r="230" fill="#00ff8e" opacity=".08"/>
+  <text x="64" y="82" fill="#00ff8e" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">EDUCATER / GRADE CHATS</text>
+  <text x="64" y="145" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="700">A space for every grade.</text>
+  <text x="64" y="180" fill="#c6d6d8" font-family="Arial, sans-serif" font-size="20">School conversations, organised by year group.</text>
+  <rect x="64" y="222" width="896" height="280" rx="22" fill="#f7faf8"/>
+  <rect x="88" y="246" width="258" height="232" rx="16" fill="#eaf2ef"/>
+  <text x="116" y="286" fill="#17323a" font-family="Arial, sans-serif" font-size="18" font-weight="700">YOUR GRADE GROUPS</text>
+  <rect x="108" y="306" width="218" height="48" rx="12" fill="#d1f6e5"/>
+  <circle cx="134" cy="330" r="9" fill="#00a978"/>
+  <text x="156" y="337" fill="#17323a" font-family="Arial, sans-serif" font-size="17" font-weight="700">Grade 8</text>
+  <rect x="108" y="366" width="218" height="48" rx="12" fill="#fff"/>
+  <circle cx="134" cy="390" r="9" fill="#9db6b4"/>
+  <text x="156" y="397" fill="#17323a" font-family="Arial, sans-serif" font-size="17">Grade 9</text>
+  <rect x="108" y="426" width="218" height="36" rx="12" fill="#fff"/>
+  <circle cx="134" cy="444" r="8" fill="#9db6b4"/>
+  <text x="156" y="450" fill="#17323a" font-family="Arial, sans-serif" font-size="16">Grade 10</text>
+  <rect x="370" y="246" width="566" height="232" rx="16" fill="#fff"/>
+  <text x="402" y="284" fill="#17323a" font-family="Arial, sans-serif" font-size="18" font-weight="700">GRADE 8 COMMUNITY</text>
+  <rect x="402" y="308" width="340" height="54" rx="16" fill="#eaf2ef"/>
+  <text x="424" y="342" fill="#36535a" font-family="Arial, sans-serif" font-size="17">Study group after school?</text>
+  <rect x="554" y="378" width="348" height="54" rx="16" fill="#d1f6e5"/>
+  <text x="578" y="412" fill="#17323a" font-family="Arial, sans-serif" font-size="17">Yes, see you in the library.</text>
+  <circle cx="882" cy="452" r="5" fill="#00a978"/>
+  <text x="402" y="460" fill="#718486" font-family="Arial, sans-serif" font-size="14">A dedicated place for school community chats</text>
+</svg>

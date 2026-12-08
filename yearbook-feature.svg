@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" role="img" aria-labelledby="title">
+  <title id="title">Educater digital yearbook</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001827"/>
+      <stop offset="1" stop-color="#073b43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="576" fill="url(#background)"/>
+  <circle cx="850" cy="96" r="220" fill="#00ff8e" opacity=".09"/>
+  <text x="64" y="82" fill="#00ff8e" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">EDUCATER / AUTO YEARBOOK</text>
+  <text x="64" y="145" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="700">A year of school memories.</text>
+  <text x="64" y="180" fill="#c6d6d8" font-family="Arial, sans-serif" font-size="20">Shared with the people who were there.</text>
+  <rect x="64" y="224" width="896" height="278" rx="22" fill="#f3f7f5"/>
+  <rect x="88" y="248" width="200" height="160" rx="14" fill="#b5d9d3"/>
+  <circle cx="188" cy="307" r="35" fill="#00a978" opacity=".75"/>
+  <path d="M108 386l48-55 40 34 31-27 41 50H108z" fill="#176d64"/>
+  <rect x="312" y="248" width="200" height="160" rx="14" fill="#c5d6e5"/>
+  <circle cx="412" cy="307" r="35" fill="#f4b65d"/>
+  <path d="M332 386l48-55 40 34 31-27 41 50H332z" fill="#52869a"/>
+  <rect x="536" y="248" width="200" height="160" rx="14" fill="#ead3c2"/>
+  <circle cx="636" cy="307" r="35" fill="#d58c70"/>
+  <path d="M556 386l48-55 40 34 31-27 41 50H556z" fill="#9b5b54"/>
+  <rect x="760" y="248" width="176" height="160" rx="14" fill="#d5e5c4"/>
+  <circle cx="848" cy="307" r="35" fill="#8dbd70"/>
+  <path d="M780 386l42-55 36 34 28-27 36 50H780z" fill="#4a895d"/>
+  <text x="90" y="452" fill="#163139" font-family="Arial, sans-serif" font-size="19" font-weight="700">Class of 2026</text>
+  <text x="90" y="480" fill="#5b7175" font-family="Arial, sans-serif" font-size="15">Moments to keep, together.</text>
+</svg>

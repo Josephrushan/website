@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" role="img" aria-labelledby="title">
+  <title id="title">Educater parent and teacher messaging</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001827"/>
+      <stop offset="1" stop-color="#073b43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="576" fill="url(#background)"/>
+  <circle cx="862" cy="100" r="220" fill="#00ff8e" opacity=".08"/>
+  <text x="64" y="82" fill="#00ff8e" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">EDUCATER / DIRECT MESSAGING</text>
+  <text x="64" y="145" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="700">School messages, in one place.</text>
+  <text x="64" y="180" fill="#c6d6d8" font-family="Arial, sans-serif" font-size="20">A direct channel for families and educators.</text>
+  <rect x="264" y="218" width="496" height="284" rx="22" fill="#f7faf8"/>
+  <path d="M286 218h452a22 22 0 0 1 22 22v42H264v-42a22 22 0 0 1 22-22z" fill="#eaf2ef"/>
+  <circle cx="300" cy="260" r="8" fill="#00a978"/>
+  <text x="322" y="267" fill="#17323a" font-family="Arial, sans-serif" font-size="18" font-weight="700">Parent ↔ Teacher</text>
+  <text x="690" y="266" fill="#718486" font-family="Arial, sans-serif" font-size="14">EDUCATER</text>
+  <rect x="294" y="302" width="270" height="54" rx="16" fill="#eaf2ef"/>
+  <text x="316" y="336" fill="#36535a" font-family="Arial, sans-serif" font-size="16">Good afternoon, how is the project going?</text>
+  <rect x="432" y="370" width="298" height="58" rx="16" fill="#d1f6e5"/>
+  <text x="454" y="395" fill="#17323a" font-family="Arial, sans-serif" font-size="16">It's going well. We shared the</text>
+  <text x="454" y="416" fill="#17323a" font-family="Arial, sans-serif" font-size="16">latest update with the class.</text>
+  <rect x="294" y="442" width="204" height="34" rx="12" fill="#eaf2ef"/>
+  <circle cx="318" cy="459" r="4" fill="#00a978"/>
+  <circle cx="334" cy="459" r="4" fill="#00a978"/>
+  <circle cx="350" cy="459" r="4" fill="#00a978"/>
+</svg>

@@ -1,3 +1,0 @@
-# Netscape HTTP Cookie File
-# Written by HTTrack Website Copier
-#HttpOnly_.clutch.co	TRUE	/	TRUE	1796584823	__cf_bm	3koSuLv3T5H3LkArJDkukE7nDI9i7URpZ8sjlmG1mu8-1796583023.823276-1.0.1.1-SMdtQTj2BOtBo4DnEFy79hMpext6a_nSpcT84d0NdUggzxJk9tbGBek0fqCDHfvxhGVxNANiaH1sXUGb.vk47AlvLUC.rO8FlTOGcP6tsKUndy0qWKivJpQrlu5Bf9kL
