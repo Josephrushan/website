@@ -1,0 +1,29 @@
+section[data-work] .work-track[data-astro-cid-vvm4xlcm] + .mt-stack[data-astro-cid-vvm4xlcm] {
+  margin-top: 1rem;
+}
+
+section[data-work] .work-track.is-stacked[data-astro-cid-vvm4xlcm] + .mt-stack[data-astro-cid-vvm4xlcm] {
+  margin-top: -6rem;
+}
+
+@media (min-width: 64rem) {
+  .work-track[data-astro-cid-vvm4xlcm] .work-view {
+    max-width: 52rem;
+    margin-inline: auto;
+  }
+
+  .work-track[data-astro-cid-vvm4xlcm].is-stacked .work-view {
+    height: min(100svh - var(--work-top) - var(--spacing-frame), 68svh);
+  }
+
+  .work-track[data-astro-cid-vvm4xlcm] .work-photo {
+    align-self: center;
+    aspect-ratio: 16 / 9;
+    flex: 0 1 auto;
+    width: min(100%, 52rem);
+  }
+
+  .work-track[data-astro-cid-vvm4xlcm] .work-strip[data-astro-cid-vvm4xlcm] {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr) auto;
+  }
+}

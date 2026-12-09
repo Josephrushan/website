@@ -1,0 +1,99 @@
+.equation-card[data-astro-cid-qmabuneq] {
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.equation-icon[data-astro-cid-qmabuneq] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  height: clamp(7rem, 34cqw, 8.5rem);
+  border: 0;
+  border-bottom: 1px solid rgba(17, 18, 20, 0.12);
+  border-radius: inherit;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  background:
+    radial-gradient(90% 130% at 0% 0%, rgba(0, 255, 142, 0.3), rgba(0, 255, 142, 0) 66%),
+    radial-gradient(90% 130% at 100% 100%, rgba(0, 255, 142, 0.3), rgba(0, 255, 142, 0) 66%),
+    #fff;
+}
+
+.equation-icon[data-astro-cid-qmabuneq]::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: radial-gradient(circle, rgba(17, 18, 20, 0.18) 0.9px, transparent 1.4px) 50% 50% / 12px 12px;
+  content: "";
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 46% 62% at 50% 50%, #111214 0%, transparent 100%);
+  mask-image: radial-gradient(ellipse 46% 62% at 50% 50%, #111214 0%, transparent 100%);
+}
+
+.equation-icon[data-astro-cid-qmabuneq] .ob-icon {
+  position: relative;
+  z-index: 1;
+  width: 112px;
+  height: 112px;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.equation-icon[data-astro-cid-qmabuneq] .ob-icon .ik {
+  stroke: #111214;
+}
+
+.equation-icon[data-astro-cid-qmabuneq] .ob-icon .is {
+  stroke: #00ff8e;
+}
+
+.equation-icon[data-astro-cid-qmabuneq] .ob-icon .ikf {
+  fill: #111214;
+}
+
+.equation-icon[data-astro-cid-qmabuneq] .ob-icon .isf {
+  fill: #00ff8e;
+}
+
+.equation-icon[data-astro-cid-qmabuneq] .ob-icon .iw {
+  fill: #fff;
+}
+
+.equation-card[data-astro-cid-qmabuneq]:hover .ob-icon,
+.equation-card[data-astro-cid-qmabuneq]:focus-visible .ob-icon {
+  transform: scale(1.07);
+}
+
+.equation-copy[data-astro-cid-qmabuneq] {
+  padding: clamp(0.75rem, 3cqw, 1rem) clamp(1.25rem, 8cqw, 1.5rem) clamp(0.75rem, 3cqw, 1rem);
+}
+
+.equation-parts[data-astro-cid-qmabuneq] .equation-copy h3[data-astro-cid-qmabuneq] {
+  font-size: clamp(1rem, 5.25cqw, 1.25rem);
+}
+
+.equation-parts[data-astro-cid-qmabuneq] > .equation-item:first-child .equation-copy p[data-astro-cid-qmabuneq] {
+  font-size: clamp(0.8125rem, 5.75cqw, 0.9375rem);
+}
+
+@media (max-width: 991px) {
+  .equation-icon[data-astro-cid-qmabuneq] .ob-icon {
+    width: 104px;
+    height: 104px;
+  }
+}
+
+@media (max-width: 767px) {
+  .equation-icon[data-astro-cid-qmabuneq] .ob-icon {
+    width: 96px;
+    height: 96px;
+  }
+}
+
+@media (max-width: 478px) {
+  .equation-icon[data-astro-cid-qmabuneq] .ob-icon {
+    width: 88px;
+    height: 88px;
+  }
+}
